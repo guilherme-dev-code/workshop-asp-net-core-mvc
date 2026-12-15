@@ -1,48 +1,167 @@
 ﻿/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
 for details on configuring this project to bundle and minify static web assets. */
 
-a.navbar-brand {
-  white-space: normal;
-  text-align: center;
-  word-break: break-all;
+/* =========================================================
+   Paleta do Flatly (Bootswatch)
+   ========================================================= */
+:root {
+    --flatly-primary: #2c3e50; /* azul-marinho */
+    --flatly-primary-dark: #1a252f;
+    --flatly-success: #18bc9c; /* verde-água */
+    --flatly-success-dark: #128f76;
+    --flatly-info: #3498db;
+    --flatly-danger: #e74c3c;
+    --flatly-light: #ecf0f1;
+    --flatly-gray: #95a5a6;
+}
+
+/* =========================================================
+   Base
+   ========================================================= */
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+/* site.css */
+.container {
+    max-width: 1200px;
+}
+
+body {
+    background-color: var(--flatly-light);
+    margin-bottom: 80px; /* espaço para o footer fixo */
 }
 
 a {
-  color: #0077cc;
+    color: var(--flatly-success);
+    text-decoration: none;
 }
 
-.btn-primary {
-  color: #fff;
-  background-color: #1b6ec2;
-  border-color: #1861ac;
+    a:hover {
+        color: var(--flatly-success-dark);
+        text-decoration: underline;
+    }
+
+h1, h2, h3 {
+    color: var(--flatly-primary);
+    font-weight: 700;
 }
 
-.nav-pills .nav-link.active, .nav-pills .show > .nav-link {
-  color: #fff;
-  background-color: #1b6ec2;
-  border-color: #1861ac;
+main h2 {
+    margin: 1.5rem 0 1rem;
+    padding-left: .75rem;
+    border-left: 5px solid var(--flatly-success);
 }
 
+/* =========================================================
+   Navbar
+   ========================================================= */
+a.navbar-brand {
+    white-space: normal;
+    text-align: center;
+    word-break: break-all;
+    font-weight: 700;
+    letter-spacing: .5px;
+}
+
+.navbar {
+    box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .15);
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, .8);
+    transition: color .15s ease-in-out;
+}
+
+    .navbar-dark .navbar-nav .nav-link:hover,
+    .navbar-dark .navbar-nav .nav-link.active {
+        color: var(--flatly-success);
+        text-decoration: none;
+    }
+
+/* =========================================================
+   Botões (deixa o Flatly mandar, só um acabamento)
+   ========================================================= */
+.btn {
+    font-weight: 600;
+    border-radius: .375rem;
+    transition: transform .1s ease-in-out, box-shadow .15s ease-in-out;
+}
+
+    .btn:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 .25rem .5rem rgba(0, 0, 0, .15);
+        text-decoration: none;
+    }
+
+/* =========================================================
+   Tabelas
+   ========================================================= */
+.table {
+    background-color: #fff;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: .5rem;
+    overflow: hidden;
+    box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .08);
+}
+
+    .table thead th {
+        --bs-table-bg: var(--flatly-primary);
+        --bs-table-color: #fff;
+        background-color: var(--flatly-primary);
+        color: #fff;
+        border: none;
+        font-size: .8rem;
+        text-transform: uppercase;
+        letter-spacing: .5px;
+        padding-top: .9rem;
+        padding-bottom: .9rem;
+    }
+
+    .table td {
+        vertical-align: middle;
+    }
+
+/* =========================================================
+   Utilitários do template
+   ========================================================= */
 .border-top {
-  border-top: 1px solid #e5e5e5;
+    border-top: 1px solid #dee2e6;
 }
+
 .border-bottom {
-  border-bottom: 1px solid #e5e5e5;
+    border-bottom: 1px solid #dee2e6;
 }
 
 .box-shadow {
-  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+    box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
 }
 
 button.accept-policy {
-  font-size: 1rem;
-  line-height: inherit;
+    font-size: 1rem;
+    line-height: inherit;
 }
 
+/* =========================================================
+   Footer
+   ========================================================= */
 .footer {
-  position: absolute;
-  bottom: 0;
-  width: 100%;
-  white-space: nowrap;
-  line-height: 60px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    white-space: nowrap;
+    line-height: 60px;
+    background-color: var(--flatly-primary);
+    border-top: none !important;
 }
+
+    .footer,
+    .footer.text-muted {
+        color: rgba(255, 255, 255, .7) !important;
+    }
+
+        .footer a {
+            color: var(--flatly-success);
+        }
