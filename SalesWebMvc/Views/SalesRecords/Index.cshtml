@@ -1,27 +1,27 @@
-﻿﻿@{
-ViewData["Title"] = "Sales Records";
+﻿@{
+    ViewData["Title"] = "Sales Records";
 }
 
 <h2>@ViewData["Title"]</h2>
 <div class="row">
     <div class="col-md-6">
-        <form class="form-horizontal" asp-action="SimpleSearch">
+        <form asp-action="SimpleSearch">
             <fieldset>
                 <legend>Simple search</legend>
-                <div class="form-group">
-                    <label for="minDate" class="col-lg-2 control-label">Min Date</label>
-                    <div class="col-lg-10">
-                        <input type="date" name="minDate" class="form-control" />
+                <div class="row mb-3">
+                    <label for="simple-minDate" class="col-lg-3 col-form-label">Min Date</label>
+                    <div class="col-lg-9">
+                        <input type="date" id="simple-minDate" name="minDate" class="form-control" />
                     </div>
                 </div>
-                <div class="form-group">
-                    <label for="maxDate" class="col-lg-2 control-label">Max Date</label>
-                    <div class="col-lg-10">
-                        <input type="date" name="maxDate" class="form-control" />
+                <div class="row mb-3">
+                    <label for="simple-maxDate" class="col-lg-3 col-form-label">Max Date</label>
+                    <div class="col-lg-9">
+                        <input type="date" id="simple-maxDate" name="maxDate" class="form-control" />
                     </div>
                 </div>
-                <div class="form-group">
-                    <div class="col-lg-10 col-lg-offset-2">
+                <div class="row mb-3">
+                    <div class="col-lg-9 offset-lg-3">
                         <button type="submit" class="btn btn-primary">Submit</button>
                     </div>
                 </div>
@@ -32,23 +32,23 @@ ViewData["Title"] = "Sales Records";
 
 <div class="row">
     <div class="col-md-6">
-        <form class="form-horizontal" asp-action="GroupingSearch">
+        <form asp-action="GroupingSearch">
             <fieldset>
                 <legend>Grouping search</legend>
-                <div class="form-group">
-                    <label for="minDate" class="col-lg-2 control-label">Min Date</label>
-                    <div class="col-lg-10">
-                        <input type="date" name="minDate" class="form-control" />
+                <div class="row mb-3">
+                    <label for="grouping-minDate" class="col-lg-3 col-form-label">Min Date</label>
+                    <div class="col-lg-9">
+                        <input type="date" id="grouping-minDate" name="minDate" class="form-control" />
                     </div>
                 </div>
-                <div class="form-group">
-                    <label for="maxDate" class="col-lg-2 control-label">Max Date</label>
-                    <div class="col-lg-10">
-                        <input type="date" name="maxDate" class="form-control" />
+                <div class="row mb-3">
+                    <label for="grouping-maxDate" class="col-lg-3 col-form-label">Max Date</label>
+                    <div class="col-lg-9">
+                        <input type="date" id="grouping-maxDate" name="maxDate" class="form-control" />
                     </div>
                 </div>
-                <div class="form-group">
-                    <div class="col-lg-10 col-lg-offset-2">
+                <div class="row mb-3">
+                    <div class="col-lg-9 offset-lg-3">
                         <button type="submit" class="btn btn-primary">Submit</button>
                     </div>
                 </div>
